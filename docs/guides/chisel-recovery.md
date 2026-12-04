@@ -75,7 +75,7 @@ The gateway is a small **lab profile**, not the full Supabase API gateway: it ac
 
 ## Source and restore contract
 
-Chisel source: public repository [`Atharvabagul84/Chisel`](https://github.com/Atharvabagul84/Chisel) at v1.0.0, commit `fdb206cb24b3319328315eadaaee01eb03fda432`. Its tracked files, except its agent instruction files (`CLAUDE.md`, `AGENTS.md`), are copied byte-for-byte (104 files) under `src/restoreproof/chisel/assets/app/`; `source-manifest.json` records their digests. The bundled snapshot makes GitHub CI reproducible without another repository token. Evidence captured before the refresh records the earlier commit.
+Chisel source: public repository [`Atharvabagul84/Chisel`](https://github.com/Atharvabagul84/Chisel) at v1.0.0 plus later dependency security updates, commit `8e828d9b25de254e3f452cbaed506497fabe37f2`. Its tracked files, except its agent instruction files (`CLAUDE.md`, `AGENTS.md`), are copied byte-for-byte (104 files) under `src/restoreproof/chisel/assets/app/`; `source-manifest.json` records their digests. The bundled snapshot makes GitHub CI reproducible without another repository token. Evidence captured before the refresh records the earlier commit.
 
 The fixed adapter accepts only that application/revision. `schemas/chisel-contract-v1.json` describes its inputs: archive path and SHA-256, expected owner/workspace/brief UUIDs, expected brief digest and a duration objective. Unknown fields, duplicate JSON keys, non-finite numbers, unsupported app revisions and invalid archives are rejected before target allocation.
 

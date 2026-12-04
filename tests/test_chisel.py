@@ -13,7 +13,7 @@ try:
     from restoreproof.chisel.resources import validate_owned
 except ImportError:
     AppContract = ChiselPostgres = validate_owned = None
-    SOURCE_COMMIT = 'fdb206cb24b3319328315eadaaee01eb03fda432'
+    SOURCE_COMMIT = '8e828d9b25de254e3f452cbaed506497fabe37f2'
 
 
 def contract_payload():
