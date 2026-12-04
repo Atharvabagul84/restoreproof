@@ -51,7 +51,7 @@ responses==0.26.3
 rfc3339-validator==0.1.4
 rpds-py==2026.9.1
 s3transfer==0.19.2
-setuptools==84.2.1
+setuptools==84.1.0
 six==1.17.0
 sympy==1.14.0
 typing-inspection==0.4.4
