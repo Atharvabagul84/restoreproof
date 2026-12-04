@@ -8,7 +8,7 @@ from pydantic import Field, field_validator
 from ..contract import (Backup, ContractError, StrictModel, MAX_CONTRACT_BYTES,
                         _reject_constant, _unique_contract_object, is_finite_json)
 
-SOURCE_COMMIT = 'fdb206cb24b3319328315eadaaee01eb03fda432'
+SOURCE_COMMIT = '8e828d9b25de254e3f452cbaed506497fabe37f2'
 UUID = Annotated[str, Field(pattern=r'^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$')]
 SHA256 = Annotated[str, Field(pattern=r'^[0-9a-f]{64}$')]
 
@@ -16,7 +16,7 @@ SHA256 = Annotated[str, Field(pattern=r'^[0-9a-f]{64}$')]
 class AppContract(StrictModel):
     version: Literal[1]
     application: Literal['chisel']
-    source_commit: Literal['fdb206cb24b3319328315eadaaee01eb03fda432']
+    source_commit: Literal['8e828d9b25de254e3f452cbaed506497fabe37f2']
     backup: Backup
     owner_id: UUID
     workspace_id: UUID

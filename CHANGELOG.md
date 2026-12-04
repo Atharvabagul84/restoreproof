@@ -4,6 +4,10 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+### Security
+- Refreshed the bundled Chisel snapshot to commit `8e828d9` (Next.js 16.4.5 and other patched dependencies).
+- Updated `certifi` and `setuptools` in the S3 lab requirements.
+
 ## [1.0.0] - 2026-10-28
 
 First public release. Pre-release versions 0.1–0.5 were developed in a private archive; their validation records are in [docs/history/](docs/history/).

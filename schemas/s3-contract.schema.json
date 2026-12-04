@@ -68,7 +68,7 @@
       "type": "string"
     },
     "source_commit": {
-      "const": "fdb206cb24b3319328315eadaaee01eb03fda432",
+      "const": "8e828d9b25de254e3f452cbaed506497fabe37f2",
       "title": "Source Commit",
       "type": "string"
     },
